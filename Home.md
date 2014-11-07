@@ -1,0 +1,14 @@
+
+we value something to talk about over conversations
+
+we value documentation after conversation.
+
+scrums is a lousy metaphor.
+
+http://blog.practicalagility.info/2014/08/how-thin-is-thin-example-of-effective.html
+
+http://gilesbowkett.blogspot.co.uk/2014/09/why-scrum-should-basically-just-die-in.html
+
+http://asyncmanifesto.org/
+
+https://www.youtube.com/watch?v=ysKaZncnJmg
