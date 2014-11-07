@@ -2,7 +2,7 @@ we value something to talk about over conversations
 
 we value documentation after conversation.
 
-we'd like a small print gag.
+we'd like a small print gag. And something about conversations about nothing. And a kick-starter to make cigarette packet shaped note pads.
 
 scrums is a lousy metaphor.
 
