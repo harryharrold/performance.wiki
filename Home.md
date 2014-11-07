@@ -1,7 +1,8 @@
-
 we value something to talk about over conversations
 
 we value documentation after conversation.
+
+we'd like a small print gag.
 
 scrums is a lousy metaphor.
 
