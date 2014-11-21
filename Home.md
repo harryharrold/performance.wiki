@@ -13,3 +13,7 @@ http://gilesbowkett.blogspot.co.uk/2014/09/why-scrum-should-basically-just-die-i
 http://asyncmanifesto.org/
 
 https://www.youtube.com/watch?v=ysKaZncnJmg
+
+http://strategy-madlibs.herokuapp.com/
+
+rewrite everything is liek agile, right? https://twitter.com/JonnyGeller/status/534415452064456704/photo/1
