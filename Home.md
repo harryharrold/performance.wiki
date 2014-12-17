@@ -4,6 +4,8 @@ we value documentation after conversation.
 
 we'd like a small print gag. And something about conversations about nothing. And a kick-starter to make cigarette packet shaped note pads.
 
+"combining agile and waterfall, the big problem!"
+
 scrums is a lousy metaphor.
 
 http://blog.practicalagility.info/2014/08/how-thin-is-thin-example-of-effective.html
