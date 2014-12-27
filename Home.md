@@ -1,3 +1,5 @@
+"Harry and Rupert present a survey of the cults, sects and heresies they’ve encountered while working with people “doing agile”, culminating in their formulation of a new “ad-hoc” manifesto.   Doctrinal purists are invited to be appalled."
+
 http://www.halfarsedagilemanifesto.org/
 
 http://labs.openviewpartners.com/agile-done-right-agile-gone-wrong/
