@@ -10,6 +10,8 @@ Cargo Cult - A metaphor we can't use as our central theme any more - well, not w
 
 Hubricism - http://www.informit.com/articles/article.aspx?p=1392832
 
+http://www.stickyminds.com/article/scrumbut-failure-deliver
+
 http://martinfowler.com/snips/201007151824.html
 
 http://www.mountaingoatsoftware.com/articles
