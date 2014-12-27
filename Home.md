@@ -1,6 +1,6 @@
 http://www.halfarsedagilemanifesto.org/
 
-http://www.informit.com/articles/article.aspx?p=1392832
+http://labs.openviewpartners.com/agile-done-right-agile-gone-wrong/
 
 Some religions:
 
