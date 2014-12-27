@@ -1,3 +1,7 @@
+http://www.halfarsedagilemanifesto.org/
+
+http://www.informit.com/articles/article.aspx?p=1392832
+
 we value something to talk about over conversations
 
 we value documentation after conversation.
@@ -24,7 +28,18 @@ http://strategy-madlibs.herokuapp.com/
 
 rewrite everything is like agile, right? https://twitter.com/JonnyGeller/status/534415452064456704/photo/1
 
-We've just done a 45 minute presentation with a strong religious metaphor without resorting to Monty Pythion gags at any time.
+
+"The most common scenario is that you will change from waterfall to Scrum and the most significant change is that you do not do analysis and documentation any more and you say that you Scrum."
+
+"Requirements / user stories are missing definition of done - very common. If you don't have definition of done (acceptance criteria) you cannot make any assumption about complexity of user story during sprint planning. If you don't have them during sprint you cannot mark user story as completed because you cannot validate it."
+
+"continuous interaction and communication."
+
+"If any team, or key individuals haven't bought in (project management, QA, development, etc) then failure is almost assured."
+
+http://www.aikidofaq.com/essays/tin/shuhari.html
+
+We've just done a 45 minute presentation with a strong religious metaphor without resorting to Monty Python gags at any time.
 
 Well, I wasn't expecting that.
 
