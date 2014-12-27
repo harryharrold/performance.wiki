@@ -2,7 +2,11 @@ http://www.halfarsedagilemanifesto.org/
 
 http://www.informit.com/articles/article.aspx?p=1392832
 
+Some religions:
+
 Cargo Cult - A metaphor we can't use as our central theme any more - well, not without extensive referencing of: http://lizkeogh.com/2009/05/22/cargo-cults-and-agile-values/
+
+Hubricism - http://www.informit.com/articles/article.aspx?p=1392832
 
 http://martinfowler.com/snips/201007151824.html
 
