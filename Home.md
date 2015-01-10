@@ -16,6 +16,10 @@ http://martinfowler.com/snips/201007151824.html
 
 http://www.mountaingoatsoftware.com/articles
 
+A list of heresies
+
+https://www.wrike.com/library/ebooks/agile-marketing-guide
+
 We value lists over almost anything else
 
 https://www.scrumalliance.org/community/articles/2014/september/agile-transformation-what-went-wrong
