@@ -65,4 +65,64 @@ We've just done a 45 minute presentation with a strong religious metaphor withou
 
 Well, I wasn't expecting that.
 
+some notes from Govcamp
+
+Possible heresy - does agile work for all devs? Should you sometimes use waterfall....
+
+@hindsightery
+@lewisnyman
+
+"they were so agile they were inflexible!"
+
+"some people thing scrum is agile"
+
+"any thing can turn to being faith based."
+
+"can be inflexible!"
+
+Post-it note sized "agile sucks"
+
+"I hate retrospectives!"
+
+"lack of partner engagement"
+
+"lack of common use"
+
+"Customers don't like it! They wanna know what + whne+ cost up front"
+
+"The name"
+
+"The 'you're not doing agile right' excuse"
+
+"Running out of time"
+
+"used by teams to hide whatr they do - often unclear"
+
+"We're agile! No sprints. No 'rituals'. Fuck tonnes of 'governance'"
+
+"Agile used as an excuse not to think beyond the current sprint"
+
+"Lack of E2E understanding"
+
+"It doesn't work for everything/everyone"
+
+"very demanding on 'client' engagement"
+
+"cargo cult practises"
+
+"Can go on without clear end - needs _more_ discipline + commitment to manage 
+
+proactively."
+
+"Don't know much about agiloe, but what I hear I don't like."
+
+"For some, agile is a religion not a business method."
+
+"Used as an excuse for no documents."
+
+"Agile development... everything else is still waterfall."
+
+"The lingo/terminology - jargon not necessary."
+
+
 
