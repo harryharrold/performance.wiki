@@ -50,6 +50,8 @@ http://strategy-madlibs.herokuapp.com/
 
 rewrite everything is like agile, right? https://twitter.com/JonnyGeller/status/534415452064456704/photo/1
 
+The manifesto as a test: http://testobsessed.com/2010/12/the-agile-acid-test/
+
 
 "The most common scenario is that you will change from waterfall to Scrum and the most significant change is that you do not do analysis and documentation any more and you say that you Scrum."
 
