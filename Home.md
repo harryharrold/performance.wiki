@@ -153,4 +153,4 @@ proactively."
 
 "The lingo/terminology - jargon not necessary."
 
-
+## a new “ad-hoc” manifesto. 
