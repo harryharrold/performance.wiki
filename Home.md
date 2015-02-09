@@ -1,14 +1,14 @@
 "Harry and Rupert present a survey of the cults, sects and heresies they’ve encountered while working with people “doing agile”, culminating in their formulation of a new “ad-hoc” manifesto.   Doctrinal purists are invited to be appalled."
 
-http://www.halfarsedagilemanifesto.org/
-
-http://labs.openviewpartners.com/agile-done-right-agile-gone-wrong/
-
-Some religions:
+Some cults:
 
 Cargo Cult - A metaphor we can't use as our central theme any more - well, not without extensive referencing of: http://lizkeogh.com/2009/05/22/cargo-cults-and-agile-values/
 
 Hubricism - http://www.informit.com/articles/article.aspx?p=1392832
+
+http://www.halfarsedagilemanifesto.org/
+
+http://labs.openviewpartners.com/agile-done-right-agile-gone-wrong/
 
 http://www.stickyminds.com/article/scrumbut-failure-deliver
 
@@ -16,7 +16,15 @@ http://martinfowler.com/snips/201007151824.html
 
 http://www.mountaingoatsoftware.com/articles
 
-A list of heresies
+Sects (...subgroups of a religious, political or philosophical belief system, usually an offshoot of a larger religious group)
+
+Scrum
+
+Kanban
+
+A list of heresies (Provocative beliefs or theories that are strongly at variance with established beliefs or customs.)
+
+"Try T-shirt sizing instead of Fibonacci sizing. To vote for S/M/L is so much faster and easier than to vote for 1,2,3,5,8,13… " Bugger, I wish I'd thought of that.
 
 https://www.wrike.com/library/ebooks/agile-marketing-guide
 
@@ -34,7 +42,7 @@ we value documentation after conversation.
 
 Another blog post that talks about heresy who we need to credit even though I've only just read their work. Although I am not sure they know what the word means, not really: http://crankypm.com/2008/09/23/agile-software-development-is-no-silver-bullet/
 
-And another one: https://rmaksimchuk.wordpress.com/2012/01/02/agile-heresy/ In a comment: "Try T-shirt sizing instead of Fibonacci sizing. To vote for S/M/L is so much faster and easier than to vote for 1,2,3,5,8,13… " Bugger, I wish I'd thought of that.
+And another one: https://rmaksimchuk.wordpress.com/2012/01/02/agile-heresy/ In a comment: 
 
 And another: http://agilescout.com/scrum-plus-agile-heresy-no-more/
 
