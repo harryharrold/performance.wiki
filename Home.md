@@ -20,6 +20,10 @@ A list of heresies
 
 https://www.wrike.com/library/ebooks/agile-marketing-guide
 
+Too much testing?
+
+http://adtmag.com/articles/2014/05/12/too-much-agile-testing.aspx
+
 We value lists over almost anything else
 
 https://www.scrumalliance.org/community/articles/2014/september/agile-transformation-what-went-wrong
@@ -27,6 +31,16 @@ https://www.scrumalliance.org/community/articles/2014/september/agile-transforma
 we value something to talk about over conversations
 
 we value documentation after conversation.
+
+Another blog post that talks about heresy who we need to credit even though I've only just read their work. Although I am not sure they know what the word means, not really: http://crankypm.com/2008/09/23/agile-software-development-is-no-silver-bullet/
+
+And another one: https://rmaksimchuk.wordpress.com/2012/01/02/agile-heresy/ In a comment: "Try T-shirt sizing instead of Fibonacci sizing. To vote for S/M/L is so much faster and easier than to vote for 1,2,3,5,8,13… " Bugger, I wish I'd thought of that.
+
+And another: http://agilescout.com/scrum-plus-agile-heresy-no-more/
+
+Myth is like heresy, right?
+
+http://www.pmhut.com/agile-myth-vs-the-practical
 
 we'd like a small print gag. And something about conversations about nothing. And a kick-starter to make cigarette packet shaped note pads.
 
