@@ -1,10 +1,20 @@
 "Harry and Rupert present a survey of the cults, sects and heresies they’ve encountered while working with people “doing agile”, culminating in their formulation of a new “ad-hoc” manifesto.   Doctrinal purists are invited to be appalled."
 
-Some cults:
+## Cults:  (... patterns of ritual behavior in connection with specific objects, within a framework of spatial and temporal coordinates.)
 
 Cargo Cult - A metaphor we can't use as our central theme any more - well, not without extensive referencing of: http://lizkeogh.com/2009/05/22/cargo-cults-and-agile-values/
 
 Hubricism - http://www.informit.com/articles/article.aspx?p=1392832
+
+"Try T-shirt sizing instead of Fibonacci sizing. To vote for S/M/L is so much faster and easier than to vote for 1,2,3,5,8,13… " Bugger, I wish I'd thought of that.
+
+## Sects (...subgroups of a religious, political or philosophical belief system, usually an offshoot of a larger religious group)
+
+Scrum
+
+Kanban
+
+## Heresies (...provocative beliefs or theories that are strongly at variance with established beliefs or customs.)
 
 http://www.halfarsedagilemanifesto.org/
 
@@ -15,16 +25,6 @@ http://www.stickyminds.com/article/scrumbut-failure-deliver
 http://martinfowler.com/snips/201007151824.html
 
 http://www.mountaingoatsoftware.com/articles
-
-Sects (...subgroups of a religious, political or philosophical belief system, usually an offshoot of a larger religious group)
-
-Scrum
-
-Kanban
-
-A list of heresies (Provocative beliefs or theories that are strongly at variance with established beliefs or customs.)
-
-"Try T-shirt sizing instead of Fibonacci sizing. To vote for S/M/L is so much faster and easier than to vote for 1,2,3,5,8,13… " Bugger, I wish I'd thought of that.
 
 https://www.wrike.com/library/ebooks/agile-marketing-guide
 
@@ -152,6 +152,5 @@ proactively."
 "Agile development... everything else is still waterfall."
 
 "The lingo/terminology - jargon not necessary."
-
 
 
