@@ -6,6 +6,8 @@ Question
 Criticise
 Iterate.
 
+History - cathedral and bazaar, ego-less programming,  No rockstars (yet) (Ah, well.... Some things have got worse.) gerald Weingburg - ego defeats the man month.
+
 2)
 
 Team member vs. individual (We think they meant it that way anyway.)
@@ -14,7 +16,7 @@ Collaboration but...
 respect other's abilities
 consultants?
 team members
-Externasl consultant vs. team member
+External consultant vs. team member
 - expertise required sporadically?
 teams vs. slaves vs. lone genuises
 reducing to slavery
@@ -24,7 +26,7 @@ reducing to genuises
 - incapable of team feeling ort change
 - arrogance, specialisation, no change to role
 
-value =for specific skills, not "role on team"
+value for specific skills, not "role on team"
 shift weight when demand changes.
 
 An agile team is inter-disciplinary team made out of specialists who - hang on, is this body-shopping
@@ -71,12 +73,38 @@ Taken to a conclusion - Agile constant upheaval. Not improvement - risk averse.
 
 6) Return to the source.
 
+Regain humanity
+
+Distribute power, don't re-position it.
+
+## A series of asides and possible heresies
+
+Good for the team, good for its members.
+
+Appropriation of ideology
+
+Resist all orthodoxies
+
+"Agile everywhere - agile is software development and what that means, you others can have it, it's not "ours" but do lease understand what it is, and consider it. There's a Checklist manifesto.
+
+In any situation, quality will vary - W maybe > A.
+
+Lego is stationery.
+
+User stories are Very Hard. (And not in the agile manifesto)
+
+The heresy of privilege - "being in an agile team is more demanding and therefore more onerous - is it 'ell. 
+
+When stand ups are about the past. That standup in the manager's office?
+
+Each sprint a little waterfall! "We can't change that, it's in the sprint"
+
+When a postit note leaves the office on a shoe.
 
 
+technologica comms intermediate such that nobody lives their full attention.
 
 
-
-team member vs. individual
 
 ## Cults:  (... patterns of ritual behavior in connection with specific objects, within a framework of spatial and temporal coordinates.)
 
