@@ -1,5 +1,57 @@
 "Harry and Rupert present a survey of the cults, sects and heresies they’ve encountered while working with people “doing agile”, culminating in their formulation of a new “ad-hoc” manifesto.   Doctrinal purists are invited to be appalled."
 
+1) 
+
+Question
+Criticise
+Iterate.
+
+2)
+
+Team member vs. individual (We think they meant it that way anyway.)
+Occasional dipping in vs genuine collaboration. 
+Collaboration but...
+respect other's abilities
+consultants?
+team members
+Externasl consultant vs. team member
+- expertise required sporadically?
+teams vs. slaves vs. lone genuises
+reducing to slavery
+- aren't capable of change
+- No agency for so long - no response to change
+reducing to genuises
+- incapable of team feeling ort change
+- arrogance, specialisation, no change to role
+
+value =for specific skills, not "role on team"
+shift weight when demand changes.
+
+An agile team is inter-disciplinary team made out of specialists who - hang on, is this body-shopping
+respect for other members, don't assume others' jobs are easy.
+...because human interactions are so complex than you have to make allowances for each other.
+
+Involvement 0-1 .... "hidden knowledge - paralysis"
+
+3) What's working?
+
+working vs, useful.
+Alpha testing vs. completed software. 
+Lack of shared stage.
+Not working bu useful?
+a) failed eperiments
+b) As definitons for later work
+c) test interfaces
+working software _before_ comprehensive documentation.
+Meta-agile - meta-teaminology - anti-departmentalism.
+The feature changes between spec. and test - the failure is in the team. The fractal team?
+
+
+
+
+
+team member vs. individual
+
 ## Cults:  (... patterns of ritual behavior in connection with specific objects, within a framework of spatial and temporal coordinates.)
 
 Cargo Cult - A metaphor we can't use as our central theme any more - well, not without extensive referencing of: http://lizkeogh.com/2009/05/22/cargo-cults-and-agile-values/
