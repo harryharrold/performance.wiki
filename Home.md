@@ -46,6 +46,32 @@ working software _before_ comprehensive documentation.
 Meta-agile - meta-teaminology - anti-departmentalism.
 The feature changes between spec. and test - the failure is in the team. The fractal team?
 
+4) Collaboration vs. contract negotiation.
+Bi-partite - excludes the user.
+Customer is....
+- doesn't articulate complexity
+- objectives
+Assumption of "customerliness" - more businesses are themselves "software cos"
+Even within a "customer" organisation, you are in a multi-party world.
+"Data contract" - promises made in complex software systems
+(We're sorry - JSON means you can't comment it.)
+Inflexibility
+Customer - team - user.
+
+5) 
+
+Fractal waterfall
+We _think_ we're agile - are we really?
+definition of done limits continual improvements
+You are never done.
+(Have you considered an alternative career? cabinet maker, maybe?)
+Even a little helps... (You'll need it when waterfall goes wrong.)
+Taken to a conclusion - Agile constant upheaval. Not improvement - risk averse.
+
+
+6) Return to the source.
+
+
 
 
 
