@@ -12,18 +12,9 @@ History - cathedral and bazaar, ego-less programming,  No rockstars (yet) (Ah, w
 
 https://github.com/harryharrold/performance/wiki/Individuals-and-interactions-over-processes-and-tools
 
-3) What's working?
+### Working software over comprehensive documentation
 
-working vs, useful.
-Alpha testing vs. completed software. 
-Lack of shared stage.
-Not working bu useful?
-a) failed eperiments
-b) As definitons for later work
-c) test interfaces
-working software _before_ comprehensive documentation.
-Meta-agile - meta-teaminology - anti-departmentalism.
-The feature changes between spec. and test - the failure is in the team. The fractal team?
+https://github.com/harryharrold/performance/wiki/Working-software-over-comprehensive-documentation
 
 ### Customer collaboration over contract negotiation
 
