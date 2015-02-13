@@ -21,10 +21,14 @@ Working software over comprehensive documentation
 Customer collaboration over contract negotiation
 Responding to change over following a plan
 
-Set that in its history. It is 2001. 
+Set that in its history. It is 2001. When people thought of "famous developer", they probably thought "Bill Gates". Maybe Linus Torvalds, if they read Time magazine. In 2001 there was no Minecraft, there was no Big Bang Theory, no IT crowd. Imagine a world before the IT crowd. 
 
 What are the apocrypha? Well, they are those texts which were around at the same time as holy writ, but did not make it in. Like theologians, we - Rupert and Harry - have no direct contact with the writer. In our case, because we haven't bothered to try. So we can't know directly why the content of the agile mainfesto is as it is, but we can attempt an analysis, using the tools of literary criticism, and guesswork.
 
-The essay cathedral and bazaar was about.
+Scrum was fifteen. (Yes, we were surprised too. The word itself was 6 or 7. Before then it was "rugby", and oh lord is that better...)
 
-, ego-less programming,  Gerald Weingburg - ego defeats the man month.
+Extreme programming was two.
+
+The Psychology of Computer Programming by Gerald Weinburg was already 30. (His concept of ego-less programming is ace.)
+
+The essay cathedral and bazaar by Eric S. Raymond was four.
