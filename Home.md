@@ -8,32 +8,7 @@ Iterate.
 
 History - cathedral and bazaar, ego-less programming,  No rockstars (yet) (Ah, well.... Some things have got worse.) gerald Weingburg - ego defeats the man month.
 
-2)
-
-Team member vs. individual (We think they meant it that way anyway.)
-Occasional dipping in vs genuine collaboration. 
-Collaboration but...
-respect other's abilities
-consultants?
-team members
-External consultant vs. team member
-- expertise required sporadically?
-teams vs. slaves vs. lone genuises
-reducing to slavery
-- aren't capable of change
-- No agency for so long - no response to change
-reducing to genuises
-- incapable of team feeling ort change
-- arrogance, specialisation, no change to role
-
-value for specific skills, not "role on team"
-shift weight when demand changes.
-
-An agile team is inter-disciplinary team made out of specialists who - hang on, is this body-shopping
-respect for other members, don't assume others' jobs are easy.
-...because human interactions are so complex than you have to make allowances for each other.
-
-Involvement 0-1 .... "hidden knowledge - paralysis"
+### section 2 cut out for work elsewhere...
 
 3) What's working?
 
