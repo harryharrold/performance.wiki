@@ -18,18 +18,7 @@ https://github.com/harryharrold/performance/wiki/Working-software-over-comprehen
 
 ### Customer collaboration over contract negotiation
 
-
-
-5) 
-
-Fractal waterfall
-We _think_ we're agile - are we really?
-definition of done limits continual improvements
-You are never done.
-(Have you considered an alternative career? cabinet maker, maybe?)
-Even a little helps... (You'll need it when waterfall goes wrong.)
-Taken to a conclusion - Agile constant upheaval. Not improvement - risk averse.
-
+### Responding to change over following a plan
 
 6) Return to the source.
 
