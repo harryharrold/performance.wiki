@@ -5,7 +5,8 @@ We aimed at a new manifesto, we aimed to poke fun at sects and heretics and the 
 If we have any wisdom at all, any slight heresy to proclaim as new orthodoxy, then it is this:
 
 Retain humanity (Remember not to swop the tyranny of process, for the tyranny of individualism.)
-Distribute power, don't re-position it. (Remember you serve your software's users as well as your customer...)
+
+Distribute power, don't re-position it. (Remember you serve your software's users as well as your customer... remember you are part of a team, you are not a rockstar.)
 
 If you can balance those, then you're doing very well indeed.
 
