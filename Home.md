@@ -1,12 +1,8 @@
 "Harry and Rupert present a survey of the cults, sects and heresies they’ve encountered while working with people “doing agile”, culminating in their formulation of a new “ad-hoc” manifesto.   Doctrinal purists are invited to be appalled."
 
-1) 
+### A setting of the scene
 
-Question
-Criticise
-Iterate.
-
-History - cathedral and bazaar, ego-less programming,  No rockstars (yet) (Ah, well.... Some things have got worse.) gerald Weingburg - ego defeats the man month.
+https://github.com/harryharrold/performance/wiki/A-setting-of-the-scene
 
 ### Individuals and interactions over processes and tools
 
