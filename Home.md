@@ -26,3 +26,4 @@ https://github.com/harryharrold/performance/wiki/an-ad-hoc-manifesto
 
 ### The dump.
 
+https://github.com/harryharrold/performance/wiki/The-dump
