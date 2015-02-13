@@ -18,6 +18,8 @@ https://github.com/harryharrold/performance/wiki/Customer-collaboration-over-con
 
 ### Responding to change over following a plan
 
+https://github.com/harryharrold/performance/wiki/Responding-to-change-over-following-a-plan
+
 ### An ad hoc manifesto?
 
 https://github.com/harryharrold/performance/wiki/an-ad-hoc-manifesto
