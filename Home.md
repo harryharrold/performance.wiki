@@ -8,21 +8,26 @@ Iterate.
 
 History - cathedral and bazaar, ego-less programming,  No rockstars (yet) (Ah, well.... Some things have got worse.) gerald Weingburg - ego defeats the man month.
 
-### section 2 cut out for work elsewhere...
+### Individuals and interactions over processes and tools
 
-### section 3 cut out for work elsewhere...
+https://github.com/harryharrold/performance/wiki/Individuals-and-interactions-over-processes-and-tools
 
-4) Collaboration vs. contract negotiation.
-Bi-partite - excludes the user.
-Customer is....
-- doesn't articulate complexity
-- objectives
-Assumption of "customerliness" - more businesses are themselves "software cos"
-Even within a "customer" organisation, you are in a multi-party world.
-"Data contract" - promises made in complex software systems
-(We're sorry - JSON means you can't comment it.)
-Inflexibility
-Customer - team - user.
+3) What's working?
+
+working vs, useful.
+Alpha testing vs. completed software. 
+Lack of shared stage.
+Not working bu useful?
+a) failed eperiments
+b) As definitons for later work
+c) test interfaces
+working software _before_ comprehensive documentation.
+Meta-agile - meta-teaminology - anti-departmentalism.
+The feature changes between spec. and test - the failure is in the team. The fractal team?
+
+### Customer collaboration over contract negotiation
+
+
 
 5) 
 
@@ -65,6 +70,23 @@ Each sprint a little waterfall! "We can't change that, it's in the sprint"
 
 When a postit note leaves the office on a shoe.
 
+A short word on tools... It's another danger of 
+
+
+
+
+### Heresy: It's not in the sprint, we're not doing it!
+
+Here the slavish adherence is to the doctrine of "sprints" as mini-waterfalls, and we will see more of this later.
+
+
+
+value for specific skills, not "role on team"
+shift weight when demand changes.
+
+
+
+Involvement 0-1 .... "hidden knowledge - paralysis"
 
 technologica comms intermediate such that nobody lives their full attention.
 
