@@ -4,7 +4,7 @@ Within the community, there was not the cult of celebrity around developers ther
 
 We suspect the Manifesto was juxtaposing individuals against an industrialised process. Artisan against menial. That's done now, and while we must guard against a return to cube-slavery, it might bring a new threat. 
 
-The flip side of What the cult of individual brings with it is the glorification of individual effort over the work of teams. Later on we'll talk about collaboration, but it crops up here too. The opposite of individual isn't necessarily only slave, but also team member. For us there's a triangle there: individual, team member, slave at each apex.
+The flip side (dark side?) the cult of individual brings with it is the glorification of individual effort over the work of teams. Later on we'll talk about collaboration, but it crops up here too. The opposite of individual isn't necessarily only slave, but also team member. For us there's a triangle there: individual, team member, slave at each apex.
 
 Reducing individuals to slaves, production line workers, call them what you will,  makes them incapable of their best work. They aren't capable of responding to change in the way agile demands. Their agency has been beaten out of them. That seems pretty clear. 
 
