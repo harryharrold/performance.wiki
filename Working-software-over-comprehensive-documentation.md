@@ -41,3 +41,8 @@ It is worth recalling here that we are reading a manifesto. A properly politcal 
 
 " (Anonymous sage 2015)
 
+So, "Useful software over comprehensive documentation". Good.
+
+While we're here lets fix the timing problem which can seduce us into reactionary thoughtcrimes, and at the same time we'll remove the stone under which anti-documentarianism born of laziness can hide.
+
+"Useful software _before_ comprehensive documentation". Right.
