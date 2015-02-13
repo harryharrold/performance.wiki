@@ -26,12 +26,16 @@ Deciding whether a piece of software is working or not turns out to be a really 
 If you're building a client for an api which doesn't yet exist can you say it is working?
 If your approach was wrong and you've built an implementation which you intend to discard is that working?
 
-Sometimes attempts to control the definition of "Working Software" can have surprising efects.
+Sometimes attempts to control the definition of "Working Software" can be surprisingly illuminating.
 
 Here's a situation:
 
 There's a feature, and it has a user story, in the conversations which formed the user story folk were exemplary in not smuggling implementation instructions into it. The story looks good, resilient. It captures a user need, and couples it to a business objective - most people who read it understand it and can immediately suggest a couple of different ways to fulfil it. Perfect.
 
-At this point someone remembers to add some acceptance criteria, or a definition of done, or somesuch. There's an obvious moment of danger here
+At this point someone remembers to add some acceptance criteria, or a definition of done, or somesuch. There's an obvious moment of danger here, the story wasn't prescriptive, but it is much easier for prescriptions to creep into acceptance criteria. But it might be that adding the acceptance criteria at all was the danger. It is hard to write good user stories; writing good acceptance criteria is harder still, since they approach functional specification - which as we all know exists in a quantum state fluctuating between impossibility and futility.
+
+Next off some development gets done, some snags arise, approaches are attempted and discarded, conversations are had. All good.
+
+Later some testing gets done. And the feature doesn't pass for all sorts of reasons. Some of which are that the acceptance criteria have failed to keep pace with the rate of change in the approach to delivering the story.
 
 
