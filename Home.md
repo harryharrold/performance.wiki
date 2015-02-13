@@ -18,6 +18,8 @@ https://github.com/harryharrold/performance/wiki/Working-software-over-comprehen
 
 ### Customer collaboration over contract negotiation
 
+https://github.com/harryharrold/performance/wiki/Customer-collaboration-over-contract-negotiation
+
 ### Responding to change over following a plan
 
 6) Return to the source.
