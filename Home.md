@@ -18,11 +18,9 @@ https://github.com/harryharrold/performance/wiki/Customer-collaboration-over-con
 
 ### Responding to change over following a plan
 
-6) Return to the source.
+### An ad hoc manifesto?
 
-Regain humanity
-
-Distribute power, don't re-position it.
+https://github.com/harryharrold/performance/wiki/an-ad-hoc-manifesto
 
 ## A series of asides and possible heresies
 
