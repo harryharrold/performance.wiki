@@ -5,7 +5,7 @@ What do we mean by working?
 working vs, useful.
 Alpha testing vs. completed software. 
 Lack of shared stage.
-Not working bu useful?
+Not working but useful?
 a) failed eperiments
 b) As definitons for later work
 c) test interfaces
