@@ -1,4 +1,4 @@
-We believe time has moved on since the Manifesto, and that's has made this specific wording less useful, to us at least, than it once was. The difference, we think, here is partly in the mainstreaming of geek culture. In 2000 there was no Minecraft, there was no Big bang Theory, no IT crowd. Imagine a world before the IT crowd. 
+We believe time has moved on since the Manifesto, and that's has made this specific wording less useful, to us at least, than it once was. The difference, we think, here is partly in the mainstreaming of geek culture. In 2001 there was no Minecraft, there was no Big bang Theory, no IT crowd. Imagine a world before the IT crowd. 
 
 Importantly, there were few famous developers. When peopel thought of "fasmous developer", they probably thought "Bill Gates". This is before Linus Torvalds' mainstream fame. Even within the community, there was not the cult of celebrity around developers there is now. Stallman, perhaps. The Cathederal and the Bazaaar had just been written, remember. There was no such thing as a "rockstar developer".  (It wasn't all bad...)
 
