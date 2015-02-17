@@ -1,5 +1,9 @@
 ## A series of asides and possible heresies
 
+https://www.flickr.com/photos/matijagrguric/4436279464/in/photostream/ - a witch hunt!
+
+https://www.flickr.com/photos/atin800/5196920800 - lego waterfall?
+
 Good for the team, good for its members.
 
 Appropriation of ideology
@@ -31,18 +35,7 @@ A short word on tools... It's another danger of
 
 Here the slavish adherence is to the doctrine of "sprints" as mini-waterfalls, and we will see more of this later.
 
-
-
-value for specific skills, not "role on team"
-shift weight when demand changes.
-
-
-
 Involvement 0-1 .... "hidden knowledge - paralysis"
-
-technologica comms intermediate such that nobody lives their full attention.
-
-
 
 ## Cults:  (... patterns of ritual behavior in connection with specific objects, within a framework of spatial and temporal coordinates.)
 
@@ -98,9 +91,6 @@ we'd like a small print gag. And something about conversations about nothing. An
 
 "combining agile and waterfall, the big problem!"
 
-scrums is a lousy metaphor. A "scrum" is two packs colliding and attempting to push each other backwards.
-
-...actually, maybe that's a good metaphor.
 
 http://blog.practicalagility.info/2014/08/how-thin-is-thin-example-of-effective.html
 
@@ -115,8 +105,6 @@ http://visage.co/scrum-youll-love/?hvid=6jAXOI
 http://strategy-madlibs.herokuapp.com/
 
 rewrite everything is like agile, right? https://twitter.com/JonnyGeller/status/534415452064456704/photo/1
-
-
 
 The manifesto as a test: http://testobsessed.com/2010/12/the-agile-acid-test/
 
@@ -183,11 +171,7 @@ Post-it note sized "agile sucks"
 
 "cargo cult practises"
 
-"Can go on without clear end - needs _more_ discipline + commitment to manage 
-
-proactively."
-
-"Don't know much about agiloe, but what I hear I don't like."
+"Don't know much about agile, but what I hear I don't like."
 
 "For some, agile is a religion not a business method."
 
