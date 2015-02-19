@@ -1,6 +1,12 @@
 ## A series of asides and possible heresies
 
-https://www.flickr.com/photos/masked-builder/5644902604 p- lego jesus.
+https://www.flickr.com/photos/apocalust/6321866162 - lego mendicant
+
+https://www.flickr.com/photos/joachim_s_mueller/86107811 - lego monk reading.
+
+https://www.flickr.com/photos/wyldkyss/6708620715 - lego religion.
+
+https://www.flickr.com/photos/masked-builder/5644902604 - lego jesus.
 
 https://www.flickr.com/photos/matijagrguric/4436279464/in/photostream/ - a witch hunt!
 
