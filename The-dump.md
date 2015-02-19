@@ -1,8 +1,8 @@
 ## A series of asides and possible heresies
 
-https://www.flickr.com/photos/matijagrguric/4436279464/in/photostream/ - a witch hunt!
+https://www.flickr.com/photos/masked-builder/5644902604 p- lego jesus.
 
-https://www.flickr.com/photos/atin800/5196920800 - lego waterfall?
+https://www.flickr.com/photos/matijagrguric/4436279464/in/photostream/ - a witch hunt!
 
 Good for the team, good for its members.
 
